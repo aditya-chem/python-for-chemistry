@@ -1,48 +1,45 @@
 # Python for Chemistry
 
-### Learning Python through Chemistry and Scientific Computing
+### Exploring the Applications of Python in Chemistry
 
 Welcome to my Python for Chemistry repository!
 
-This repository documents my journey of learning Python and exploring its applications in Chemistry and scientific research.
+This repository documents my journey of learning Python and exploring its practical applications in Chemistry and scientific research.
 
 ## Learning Objectives
 
-- Learn Python programming fundamentals.
-- Apply Python to chemical calculations.
-- Explore molecular data analysis.
-- Develop scientific data visualization skills.
-- Explore cheminformatics and computational chemistry.
+- Develop fundamental Python programming skills.
+- Apply Python to basic chemical calculations.
+- Explore computational approaches to chemistry.
+- Learn to process and interpret scientific data.
+- Develop simple chemistry-related programming projects.
 
 ## Planned Projects
 
 | Project | Description |
 |---|---|
-| Molecular Weight Calculator | Calculate molecular weight from chemical formulas |
-| Chemical Data Visualization | Visualize scientific data using Python |
-| SMILES Analysis | Explore molecular representations |
-| Molecular Properties | Calculate basic molecular descriptors |
+| Molecular Weight Calculator | Calculate molecular weights from chemical formulas. |
+| Reaction Yield Calculator | Calculate theoretical and percentage yield of chemical reactions. |
+| Solution Concentration Calculator | Perform basic molarity and dilution calculations. |
+| TLC Rf Calculator | Calculate retention factor (Rf) values from TLC measurements. |
 
-## Tools & Technologies
+## Programming
 
-- Python
-- Jupyter Notebook
-- NumPy
-- Pandas
-- Matplotlib
-- RDKit (Planned)
+- Python (Currently Learning)
 
-## Research Interests
+## Areas of Interest
 
-- Organic Synthesis
+- Synthetic Organic Chemistry
+- Organic Reaction Chemistry
 - Computational Chemistry
-- Cheminformatics
-- Computer-Aided Drug Design
+- Scientific Data Analysis
 
 ## About Me
 
-I am a Chemistry student interested in Organic Synthesis and Computational Chemistry. This repository is part of my journey toward integrating programming and chemistry in scientific research.
+I am a Chemistry student primarily interested in Synthetic Organic Chemistry, with an additional interest in Computational Chemistry.
+
+This repository represents my journey of learning programming and applying it to practical problems in Chemistry.
 
 ---
 
-*Learning, exploring, and applying Python to understand Chemistry.*
+*Learning Python, exploring chemistry, and developing through research.*
